@@ -1,3 +1,5 @@
+## Update to Minecraft 26.3
+
 ### Glow Paste 1.0.2
 - Fixed glow paste being duplicated when breaking waterlogged glowing blocks
 - Fixed modified clients being able to remove glow paste from anywhere
