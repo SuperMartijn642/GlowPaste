@@ -54,7 +54,7 @@ public class GlowPasteItem extends BaseItem {
             return false;
         if(level.isClientSide()){
             GlowPaste.CHANNEL.sendToServer(new HitGlowingPacket(pos, side));
-            player.playSound(level.getBlockState(pos).getSoundType().getHitSound());
+            level.getBlockState(pos).getSounds(level).hitSound().ifPresent(player::playSound);
         }else{
             glowingBlocks.clear(pos.getX(), pos.getY(), pos.getZ());
             if(!player.preventsBlockDrops())
