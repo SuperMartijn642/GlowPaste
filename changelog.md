@@ -1,3 +1,5 @@
+## Update to Minecraft 26.4
+
 ### Glow Paste 1.0.2
 - Fixed glow paste being duplicated when breaking waterlogged glowing blocks
 - Fixed modified clients being able to remove glow paste from anywhere
@@ -7,8 +9,6 @@
 
 ### Glow Paste 1.0.1
 - Fixed incorrect coordinate conversions when in negative coordinate chunks
-
-## Update to Minecraft 26.4
 
 ## Update to Minecraft 26.3
 
